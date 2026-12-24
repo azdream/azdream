@@ -33,6 +33,7 @@
 - 💻 **Role:** Senior Backend Engineer — Enterprise Collaboration Platforms & Workflow Automation
 - 🧱 **Experience:** 16 years in enterprise software, 12+ of them on one groupware product
 - ⚡ **Core Focus:** Workflow Automation · API Integrations · Data Pipelines · Multi-Agent Systems · Knowledge & Ontology
+- 🔭 **I enjoy:** Solving fun problems with AI. I deliver on what I know and properly learn what I don't.
 - 🤖 **Philosophy:** *"AI is not just a tool. AI is a team."*
 - 🌐 **Home & Lab:** [ethices.com](https://ethices.com) · [blog.ethices.com](https://blog.ethices.com)
 - 📍 **Location:** South Korea (`UTC+9`)

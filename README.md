@@ -11,6 +11,7 @@
 <p>
   <a href="https://ethices.com"><img src="https://img.shields.io/badge/ETHICES-ethices.com-ff6b9d?style=for-the-badge&logo=sparkles&logoColor=white" alt="ETHICES Homepage" /></a>
   <a href="https://blog.ethices.com"><img src="https://img.shields.io/badge/Terminal-blog.ethices.com-7c5cff?style=for-the-badge&logo=gnometerminal&logoColor=white" alt="Project2036 Terminal" /></a>
+  <a href="https://www.linkedin.com/in/taeyang-eom-1bb974269"><img src="https://img.shields.io/badge/LinkedIn-Profile-0a66c2?style=for-the-badge" alt="LinkedIn Profile" /></a>
 </p>
 
 <p>
@@ -29,7 +30,8 @@
 
 > **"Technology should put goodness first — 51% of Good shapes the future."** — [ethices.com](https://ethices.com)
 
-- 💻 **Role:** Software Developer — Enterprise Back-office & Workflow Automation
+- 💻 **Role:** Senior Backend Engineer — Enterprise Collaboration Platforms & Workflow Automation
+- 🧱 **Experience:** 16 years in enterprise software, 12+ of them on one groupware product
 - ⚡ **Core Focus:** Workflow Automation · API Integrations · Data Pipelines · Multi-Agent Systems · Knowledge & Ontology
 - 🤖 **Philosophy:** *"AI is not just a tool. AI is a team."*
 - 🌐 **Home & Lab:** [ethices.com](https://ethices.com) · [blog.ethices.com](https://blog.ethices.com)
@@ -111,6 +113,10 @@
 ### 🧩 Open-Source & Community Repositories
 
 <div align="center">
+
+<p>
+  <a href="https://github.com/azdream/agent-goal-compass"><img width="48%" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=azdream&repo=agent-goal-compass&theme=tokyonight&border_color=ffb86c&border_radius=12&title_color=ffb86c&icon_color=7dcfff&text_color=e2e8f0&bg_color=45,241838,141c33&description_lines_count=2" alt="agent-goal-compass" /></a>
+</p>
 
 <p>
   <a href="https://github.com/azdream/ai-agent-gateway"><img width="48%" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=azdream&repo=ai-agent-gateway&theme=tokyonight&border_color=ff7eb6&border_radius=12&title_color=ffb86c&icon_color=7dcfff&text_color=e2e8f0&bg_color=45,241838,141c33&description_lines_count=2" alt="ai-agent-gateway" /></a>
